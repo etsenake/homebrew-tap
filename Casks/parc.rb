@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "parc" do
-  version "2.19.0"
-  sha256 "c066c4479d002138469b109f66e546cc3e380a95533ba946cb81573af008aec9"
+  version "2.19.1"
+  sha256 "4e1d3168ef761a1dc4c7c35dd8fe36027fc2efb0c0a4246322a9f1e1a6b895f0"
 
   url "https://github.com/etsenake/parc-releases/releases/download/v#{version}/Parc-arm64.dmg"
   name "Parc"
